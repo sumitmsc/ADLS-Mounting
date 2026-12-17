@@ -1,0 +1,16 @@
+{
+	"name": "adfdevedcentradb",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "758401ba-1096-4ff0-a4a5-39e4c7a4615b",
+		"tenantId": "03bedeb3-b700-4638-a90d-7723e7faa375"
+	}
+}
